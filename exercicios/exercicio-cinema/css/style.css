@@ -1,0 +1,18 @@
+.amanha {
+    color: darkblue;
+}
+.hoje {
+    color: darkred;
+}
+a {
+    text-decoration: none;
+}
+h2 {
+    color: seagreen;
+}
+p {
+    font-size: 20px;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
